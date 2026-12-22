@@ -11,7 +11,7 @@ README = ROOT / "README.md"
 OWNER = "Smutek0814"
 FEATURED = {
     1167167753: ("学迹", "Android · iOS", "StudyTrack"),
-    1393355794: ("Akiro 博客 / Akiro Blog", "Web", "Akiro_Website"),
+    1393355794: ("Smutek 博客 / Smutek Blog", "Web", "Smutek_Website"),
 }
 
 

@@ -19,15 +19,15 @@ Track exams offline or import scores from Excel. Compare semesters to see which 
 
 **Kotlin · Jetpack Compose · SwiftUI**　[下载 / Releases](https://github.com/Smutek0814/StudyTrack/releases)
 
-### [Akiro 博客 / Akiro Blog · Akiro&#95;Website](https://github.com/Smutek0814/Akiro_Website)　<sub>Web　★ 1</sub>
+### [Smutek 博客 / Smutek Blog · Smutek&#95;Website](https://github.com/Smutek0814/Smutek_Website)　<sub>Web　★ 1</sub>
 
-> Akiro&#95;Website（个人博客网站）
+> Smutek&#95;Website（个人博客网站）
 
 在后台用 Markdown 写草稿、预览排版，发布后读者看到的是静态页面。评论由独立的 Express 服务处理。
 
 Draft and preview posts in Markdown. Astro publishes static pages, while a separate Express service handles comments.
 
-**Astro · Node.js · Express**　[部署指南 / Deployment](https://github.com/Smutek0814/Akiro_Website/blob/main/docs/DEPLOYMENT.md)
+**Astro · Node.js · Express**　[部署指南 / Deployment](https://github.com/Smutek0814/Smutek_Website/blob/main/docs/DEPLOYMENT.md)
 
 <!-- projects:end -->
 
@@ -39,7 +39,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 **语言分布 · Languages**　<sub>按公开原创仓库的代码字节数统计 / By code bytes</sub>
 
-JavaScript 43.3% · Kotlin 24.5% · Swift 14.1% · CSS 10.8% · Astro 5.5% · TypeScript 1.0% · Shell 0.4% · Python 0.4% · Java &lt;0.1%
+JavaScript 45.0% · Kotlin 23.5% · Swift 13.5% · CSS 10.8% · Astro 5.3% · TypeScript 1.0% · Shell 0.4% · Python 0.4% · Java &lt;0.1%
 
 <!-- languages:end -->
 

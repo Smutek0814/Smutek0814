@@ -28,7 +28,10 @@ class ProfileTests(unittest.TestCase):
         text = projects({1167167753: self.repo | dict(name="renamed", stargazers_count=9)})
         self.assertIn("/renamed/releases", text)
         self.assertIn("★ 9", text)
-        self.assertNotIn("Akiro", text)
+        self.assertNotIn("Smutek Blog", text)
+        blog = projects({1393355794: self.repo | dict(name="Smutek_Website")})
+        self.assertIn("Smutek 博客 / Smutek Blog", blog)
+        self.assertIn(f"/{OWNER}/Smutek_Website/blob/main/docs/DEPLOYMENT.md", blog)
         self.assertNotIn("StudyTrack", projects({}))
 
     def test_languages(self):

@@ -9,7 +9,9 @@
 
 <!-- projects:start -->
 
-### [学迹 StudyTrack](https://github.com/Smutek0814/StudyTrack)　<sub>Android · iOS</sub>
+### [学迹 StudyTrack](https://github.com/Smutek0814/StudyTrack)　<sub>Android · iOS　★ 22</sub>
+
+> 一个记录和管理学习的免费开源APP
 
 把几次考试的成绩放在一起，看看哪门课进步最多。可以从 Excel 导入成绩，也可以离线记录，跨学期比较。
 
@@ -17,7 +19,9 @@ Track exams offline or import scores from Excel. Compare semesters to see which 
 
 **Kotlin · Jetpack Compose · SwiftUI**　[下载 / Releases](https://github.com/Smutek0814/StudyTrack/releases)
 
-### [Akiro 博客 / Akiro Blog](https://github.com/Smutek0814/Akiro_Website)　<sub>Web</sub>
+### [Akiro 博客 / Akiro Blog · Akiro&#95;Website](https://github.com/Smutek0814/Akiro_Website)　<sub>Web　★ 1</sub>
+
+> Akiro&#95;Website（个人博客网站）
 
 在后台用 Markdown 写草稿、预览排版，发布后读者看到的是静态页面。评论由独立的 Express 服务处理。
 
@@ -32,6 +36,10 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 <p align="center"><img src="assets/stack.svg" width="386" alt="Kotlin, Swift, Astro, JavaScript, TypeScript, Node.js, Express"></p>
 
 <!-- languages:start -->
+
+**语言分布 · Languages**　<sub>按公开原创仓库的代码字节数统计 / By code bytes</sub>
+
+JavaScript 43.3% · Kotlin 24.5% · Swift 14.1% · CSS 10.8% · Astro 5.5% · TypeScript 1.0% · Shell 0.4% · Python 0.4% · Java &lt;0.1%
 
 <!-- languages:end -->
 

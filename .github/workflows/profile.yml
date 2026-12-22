@@ -1,0 +1,35 @@
+name: Sync public projects
+on:
+  schedule:
+    - cron: "17 0,6,12,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'Smutek0814/Smutek0814' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Test rendering and visibility filters
+        run: python3 -B -m unittest discover -s scripts
+      - name: Read public repositories and refresh README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update.py
+      - name: Publish only when content changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Profile is up to date."
+            exit 0
+          fi
+          git add -- README.md
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public projects and language statistics'
+          git push origin HEAD:main

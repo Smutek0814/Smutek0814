@@ -7,6 +7,8 @@
 
 ## 作品 · Projects
 
+<!-- projects:start -->
+
 ### [学迹 StudyTrack](https://github.com/Smutek0814/StudyTrack)　<sub>Android · iOS</sub>
 
 把几次考试的成绩放在一起，看看哪门课进步最多。可以从 Excel 导入成绩，也可以离线记录，跨学期比较。
@@ -23,9 +25,15 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 **Astro · Node.js · Express**　[部署指南 / Deployment](https://github.com/Smutek0814/Akiro_Website/blob/main/docs/DEPLOYMENT.md)
 
+<!-- projects:end -->
+
 ## 常用技术 · Tech stack
 
 <p align="center"><img src="assets/stack.svg" width="386" alt="Kotlin, Swift, Astro, JavaScript, TypeScript, Node.js, Express"></p>
+
+<!-- languages:start -->
+
+<!-- languages:end -->
 
 ## 贡献足迹 · Contributions
 

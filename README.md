@@ -39,7 +39,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 **语言分布 · Languages**　<sub>按公开原创仓库的代码字节数统计 / By code bytes</sub>
 
-JavaScript 45.0% · Kotlin 23.5% · Swift 13.5% · CSS 10.8% · Astro 5.3% · TypeScript 1.0% · Shell 0.4% · Python 0.4% · Java &lt;0.1%
+JavaScript 45.1% · Kotlin 23.5% · Swift 13.5% · CSS 10.8% · Astro 5.3% · TypeScript 0.9% · Shell 0.4% · Python 0.4% · Java &lt;0.1%
 
 <!-- languages:end -->
 

@@ -1,4 +1,4 @@
-![Hi, I'm Smutek · Android / iOS / Web](assets/hello.svg)
+![Smutek · Android / iOS / Web](assets/pixel-cat.svg)
 
 <p align="center">
   我写了一个能离线用的成绩册，也搭了一个可以用 Markdown 写文章的博客。<br>

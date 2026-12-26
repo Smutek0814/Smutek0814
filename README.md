@@ -34,7 +34,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 | 仓库 · Repository | 简介 · Description | 语言 · Language | ★ |
 | :--- | :--- | :--- | ---: |
 | [Orbit](https://github.com/Smutek0814/Orbit) | Obsidian 个人管理插件，集成仪表盘、日记与手动 Git 备份。 | TypeScript | 0 |
-| [UI-Design-Specification](https://github.com/Smutek0814/UI-Design-Specification) | 面向独立开发者和 AI 的跨平台 UI 设计规范、交互示例与评审工作台。CC BY-NC 4&#46;0。 | Python | 0 |
+| [UI-Design-Specification](https://github.com/Smutek0814/UI-Design-Specification) | 面向独立开发者和 AI 的跨平台 UI 设计规范、交互示例与评审工作台。CC BY-NC 4&#46;0。 | HTML | 0 |
 
 <!-- projects:end -->
 
@@ -46,7 +46,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 **语言分布 · Languages**　<sub>按公开原创仓库的代码字节数统计 / By code bytes</sub>
 
-JavaScript 42.7% · Kotlin 20.9% · Swift 12.0% · CSS 10.2% · TypeScript 6.8% · Astro 5.1% · Python 1.9% · Shell 0.3% · Java &lt;0.1%
+Kotlin 46.3% · HTML 45.8% · JavaScript 4.0% · Swift 1.1% · CSS 1.0% · Python 0.7% · TypeScript 0.6% · Astro 0.5% · Shell &lt;0.1% · C&#43;&#43; &lt;0.1% · Java &lt;0.1%
 
 <!-- languages:end -->
 

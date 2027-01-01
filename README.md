@@ -33,6 +33,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 | 仓库 · Repository | 简介 · Description | 语言 · Language | ★ |
 | :--- | :--- | :--- | ---: |
+| [Tida](https://github.com/Smutek0814/Tida) | 面向个人开发者与效率追求者的本地优先（Local-First）一体化工作台。通过打通&#8220;待办流转、GitHub 项目、思维导图式资料库与个人活动遥测&#8221;，让零散的任务、代码仓库与参考资料在同一套上下文中自然流转、产生回响。 | Dart | 1 |
 | [UI-Design-Specification](https://github.com/Smutek0814/UI-Design-Specification) | 面向独立开发者和 AI 的跨平台 UI 设计规范、交互示例与评审工作台。CC BY-NC 4&#46;0。 | HTML | 1 |
 
 <!-- projects:end -->
@@ -45,7 +46,7 @@ Draft and preview posts in Markdown. Astro publishes static pages, while a separ
 
 **语言分布 · Languages**　<sub>按公开原创仓库的代码字节数统计 / By code bytes</sub>
 
-HTML 43.2% · TypeScript 33.6% · Kotlin 8.9% · JavaScript 7.2% · MDX 4.8% · CSS 1.0% · Rust 0.6% · Vue 0.2% · Swift 0.2% · Python 0.1% · Astro 0.1% · Svelte &lt;0.1% · Haml &lt;0.1% · Shell &lt;0.1% · TLA &lt;0.1% · SCSS &lt;0.1% · C&#43;&#43; &lt;0.1% · Less &lt;0.1% · Dockerfile &lt;0.1% · Makefile &lt;0.1% · Java &lt;0.1%
+HTML 43.1% · TypeScript 33.6% · Kotlin 8.9% · JavaScript 7.2% · MDX 4.8% · CSS 1.0% · Rust 0.6% · Vue 0.2% · Swift 0.2% · Python 0.1% · Dart 0.1% · Astro 0.1% · Svelte &lt;0.1% · C&#43;&#43; &lt;0.1% · PowerShell &lt;0.1% · Haml &lt;0.1% · Shell &lt;0.1% · TLA &lt;0.1% · SCSS &lt;0.1% · CMake &lt;0.1% · Less &lt;0.1% · Dockerfile &lt;0.1% · Makefile &lt;0.1% · Java &lt;0.1% · C &lt;0.1%
 
 <!-- languages:end -->
 
